@@ -62,7 +62,7 @@ func (e *ConnectionError) Error() string {
 func (e *ConnectionError) Unwrap() error { return e.Err }
 
 var (
-	quotaCodes       = map[string]bool{"OUT_OF_CREDITS": true, "QUOTA_EXCEEDED": true, "CREDIT_LIMIT_REACHED": true}
+	quotaCodes       = map[string]bool{"CREDITS_EXHAUSTED": true, "KEY_BUDGET_EXHAUSTED": true, "SPEND_CAP_REACHED": true, "OUT_OF_CREDITS": true, "QUOTA_EXCEEDED": true, "CREDIT_LIMIT_REACHED": true}
 	calculationCodes = map[string]bool{"CALCULATION_ERROR": true, "EPHEMERIS_ERROR": true}
 )
 

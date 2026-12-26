@@ -77,6 +77,10 @@ func TestClassifiesErrors(t *testing.T) {
 		{404, "", ErrNotFound},
 		{422, "", ErrUnprocessableEntity},
 		{429, "OUT_OF_CREDITS", ErrQuotaExceeded},
+		{429, "CREDITS_EXHAUSTED", ErrQuotaExceeded},
+		{429, "KEY_BUDGET_EXHAUSTED", ErrQuotaExceeded},
+		{429, "SPEND_CAP_REACHED", ErrQuotaExceeded},
+		{429, "RATE_LIMIT", ErrRateLimit},
 		{400, "CALCULATION_ERROR", ErrCalculation},
 		{418, "", ErrUnexpectedReply},
 	}
